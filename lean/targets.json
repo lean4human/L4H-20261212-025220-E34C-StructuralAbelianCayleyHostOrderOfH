@@ -24,6 +24,30 @@
           "value": "对剩余宿主阶数的结构排除将解释为何原文构造的三十六阶宿主最优。命题五点四表明，仅把宿主度数下界与 Erdős–Kelly 条件结合，对此图所能得到的阶数下界至多为二十六。"
         }
       },
+      "review": {
+        "boundary_cases": "Both twenty-four and thirty-five are included. Smaller orders are already excluded and order thirty-six is attained in the source.",
+        "correspondence": {
+          "conclusion": "Every order from twenty-four through thirty-five is excluded. The paper already excludes lower orders by hand and exhibits the order thirty-six host.",
+          "correspondence": "Lean encodes the graph and induced-host predicate. Negating existence in every group in the interval gives the requested mathematical exclusion.",
+          "definitions": "Figure Three gives the graph. Section Two gives the group, connection set and induced injection, including the difference of labels.",
+          "hypotheses": "The host group is finite, additive and abelian. Each group has an order in the interval and each candidate embedding uses an admissible connection set.",
+          "reviewer": "site-review-Qf1llo3z-GKTAXdAxQPk7pZ1VhZ7g0Toz8p35upiWb4",
+          "scope": "The manuscript asks for the structural proof method. The argument must substantiate that method, since the Lean proposition expresses the exclusion conclusion.",
+          "source_statement": "Section Eight, Problem Two expressly asks for a structural explanation of the minimum host order of the cubic graph H."
+        },
+        "dependencies": "Section Two and Figure Three give the definitions. Theorem Four dot Twenty-Two and the proof of Theorem Five dot One give the boundaries, and Table Two records the computational result.",
+        "domains": "One fixed sixteen-vertex graph is tested against all finite additive abelian groups of the specified orders, all admissible sets and all injective labellings.",
+        "evidence": {
+          "audit_sha256": "dab4d05a3db7ca867b2f6740a12074eb6b254a017c9ca93def8dec2ba0dbfb52",
+          "owner_pull_request": 1,
+          "proposal_sha256": "0c09f2898f06fe9818de01498a1c2ce6b978917ab8b88fdc5631a4902766d96c"
+        },
+        "nonvacuity": "Cyclic groups occur at every candidate order, and the graph’s distinct pairs include edges as well as nonedges.",
+        "preparer": "site-publication-698c513176a87dd7d272fa29bbd8cab3c7e8f47c",
+        "reviewer": "site-review-Qf1llo3z-GKTAXdAxQPk7pZ1VhZ7g0Toz8p35upiWb4",
+        "source_sha256": "ab10058584ca39e5eaa605f44bc19c32a79f2b256d9d838cbdb0ef553e9ddc41",
+        "target_digest": "6d726c7a5814932c6378973e4a2ffbdb97348a90fc799ce04ac743022fc391f8"
+      },
       "source": {
         "authors": [
           "Rigobert Fokam Souop",
@@ -35,7 +59,7 @@
         "revision": "698c513176a87dd7d272fa29bbd8cab3c7e8f47c",
         "sha256": "ab10058584ca39e5eaa605f44bc19c32a79f2b256d9d838cbdb0ef553e9ddc41"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "6d726c7a5814932c6378973e4a2ffbdb97348a90fc799ce04ac743022fc391f8"
     }
   }
