@@ -1,0 +1,100 @@
+{
+  "clauses": [
+    {
+      "excerpt": "The graph $H$ has sixteen vertices. It is obtained by joining one new vertex to the subdivision vertex in each of three disjoint copies of $K_4$ with one edge subdivided.",
+      "id": "graph-construction",
+      "lean_fragment": "def fokamSouopBitjokaHAdj :\n    Option (Fin 3 × Fin 5) → Option (Fin 3 × Fin 5) → Prop\n  | none, none => False\n  | none, some (_, b) => b = 4\n  | some (_, a), none => a = 4\n  | some (i, a), some (j, b) =>\n      i = j ∧\n        ((a = 4 ∧ (b = 0 ∨ b = 1)) ∨\n         (b = 4 ∧ (a = 0 ∨ a = 1)) ∨\n         (a ≠ 4 ∧ b ≠ 4 ∧ a ≠ b ∧\n          ¬ ((a = 0 ∧ b = 1) ∨ (a = 1 ∧ b = 0))))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Let $\\Gamma$ be a finite additive abelian group and let $S\\subseteq\\Gamma$ satisfy $S=-S$ and $0\\notin S$.",
+      "id": "finite-abelian-host",
+      "lean_fragment": "def fokamSouopBitjokaHHasCayleyHost (A : Type) [AddCommGroup A] : Prop :=\n  ∃ S : Set A, 0 ∉ S ∧ (∀ s ∈ S, -s ∈ S) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "An induced embedding is an injection $\\lambda\\colon V(H)\\to\\Gamma$ such that, for every pair of distinct vertices $u,v$, $u\\sim_H v$ if and only if $\\lambda(u)-\\lambda(v)\\in S$.",
+      "id": "induced-embedding",
+      "lean_fragment": "    ∃ f : Option (Fin 3 × Fin 5) → A, Function.Injective f ∧\n      ∀ u v, u ≠ v → (fokamSouopBitjokaHAdj u v ↔ f u - f v ∈ S)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The exclusion is over all such groups with $24\\leq|\\Gamma|<36$ and all their connection sets.",
+      "id": "exclusion-range",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ (A : Type) [AddCommGroup A] [Finite A],\n    24 ≤ Nat.card A → Nat.card A < 36 → ¬ fokamSouopBitjokaHHasCayleyHost A",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The proof of Theorem 5.1 already rules out orders below $24$ without computer assistance. Theorem 4.22 gives a host of order $36$ in $\\mathbb{Z}_2 \\times \\mathbb{Z}_{18}$. The checked SAT computations establish $\\eta(H)=36$. Explain the exclusion of the remaining orders through the structure of $H$ and its potential abelian Cayley hosts, independently of the exhaustive SAT search in the paper.",
+      "id": "structural-explanation",
+      "lean_fragment": "/-- Problem 2 asks for a structural explanation of the exclusion of the\nhost orders left by the computer-free lower bound and the explicit host. -/\ndef wishpool_target_prop : Prop :=\n  ∀ (A : Type) [AddCommGroup A] [Finite A],\n    24 ≤ Nat.card A → Nat.card A < 36 → ¬ fokamSouopBitjokaHHasCayleyHost A",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-698c513176a87dd7d272fa29bbd8cab3c7e8f47c",
+  "reading": {
+    "en": {
+      "contribution": "The statement specifies the remaining exclusion for every finite abelian host of order twenty-four through thirty-five and preserves the request for an argument based on the graph and host structure.",
+      "credit": "Rigobert Fokam Souop and Laurent Bitjoka posed this question in Section Eight, Problem Two. They gave the explicit host and the computer-free lower bound and established the exact value with checked SAT certificates.",
+      "motivation": "A structural explanation would show why the smallest abelian Cayley host of the sixteen-vertex cubic graph has order thirty-six. Checked computations settle the value, and the paper shows why a lower bound on host degree alone cannot reach it.",
+      "statement": "Give a structural argument that the graph $H$ has no induced embedding into any abelian Cayley graph of order $24$ through $35$. The graph $H$ has sixteen vertices. It is obtained by joining one new vertex to the subdivision vertex in each of three disjoint copies of $K_4$ with one edge subdivided.\n\nThe proof of Theorem 5.1 already rules out orders below $24$ without computer assistance. Theorem 4.22 gives a host of order $36$ in $\\mathbb{Z}_2 \\times \\mathbb{Z}_{18}$. The checked SAT computations establish $\\eta(H)=36$. Explain the exclusion of the remaining orders through the structure of $H$ and its potential abelian Cayley hosts, independently of the exhaustive SAT search in the paper.",
+      "title": "A structural explanation of the minimum abelian Cayley host order of H"
+    },
+    "zh": {
+      "contribution": "本题要求排除二十四至三十五阶的所有有限阿贝尔宿主，并保留原题利用客图及宿主结构给出论证的要求。",
+      "credit": "Rigobert Fokam Souop 和 Laurent Bitjoka 在第八节问题二提出这一子问。他们给出了显式宿主及无计算下界，并用经过核验的 SAT 证书确立了精确数值。",
+      "motivation": "结构论证将解释为何这张十六顶点三正则图的最小阿贝尔 Cayley 宿主阶数为三十六。原文的证书核验已确定数值，也说明了只用宿主度数下界为何达不到精确值。",
+      "statement": "给出结构论证，证明图 $H$ 不能诱导嵌入任何阶数在 $24$ 至 $35$ 之间的阿贝尔 Cayley 图。图 $H$ 有十六个顶点。取三个互不相交的副本，每个副本由 $K_4$ 的一条边细分一次得到，再添加一个新顶点并将其与每个副本的细分顶点相连。\n\n定理 5.1 的证明已用无计算的论证排除了小于 $24$ 的阶数。定理 4.22 在 $\\mathbb{Z}_2 \\times \\mathbb{Z}_{18}$ 上给出一个 $36$ 阶宿主。经证书核验的 SAT 计算确立了 $\\eta(H)=36$。请利用 $H$ 及其候选阿贝尔 Cayley 宿主的结构解释为何剩余阶数均不可能，给出独立于原文穷尽 SAT 搜索的论证。",
+      "title": "图 H 的最小阿贝尔 Cayley 宿主阶数的结构解释"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-025220-E34C-StructuralAbelianCayleyHostOrderOfH",
+  "review_scope": {
+    "boundary_cases": "Both twenty-four and thirty-five are included. Smaller orders are already excluded and order thirty-six is attained in the source.",
+    "correspondence": {
+      "conclusion": "Every order from twenty-four through thirty-five is excluded. The paper already excludes lower orders by hand and exhibits the order thirty-six host.",
+      "correspondence": "Lean encodes the graph and induced-host predicate. Negating existence in every group in the interval gives the requested mathematical exclusion.",
+      "definitions": "Figure Three gives the graph. Section Two gives the group, connection set and induced injection, including the difference of labels.",
+      "hypotheses": "The host group is finite, additive and abelian. Each group has an order in the interval and each candidate embedding uses an admissible connection set.",
+      "reviewer": "site-review-Qf1llo3z-GKTAXdAxQPk7pZ1VhZ7g0Toz8p35upiWb4",
+      "scope": "The manuscript asks for the structural proof method. The argument must substantiate that method, since the Lean proposition expresses the exclusion conclusion.",
+      "source_statement": "Section Eight, Problem Two expressly asks for a structural explanation of the minimum host order of the cubic graph H."
+    },
+    "dependencies": "Section Two and Figure Three give the definitions. Theorem Four dot Twenty-Two and the proof of Theorem Five dot One give the boundaries, and Table Two records the computational result.",
+    "domains": "One fixed sixteen-vertex graph is tested against all finite additive abelian groups of the specified orders, all admissible sets and all injective labellings.",
+    "nonvacuity": "Cyclic groups occur at every candidate order, and the graph’s distinct pairs include edges as well as nonedges.",
+    "preparer": "site-publication-698c513176a87dd7d272fa29bbd8cab3c7e8f47c",
+    "reviewer": "site-review-Qf1llo3z-GKTAXdAxQPk7pZ1VhZ7g0Toz8p35upiWb4",
+    "source_sha256": "ab10058584ca39e5eaa605f44bc19c32a79f2b256d9d838cbdb0ef553e9ddc41",
+    "target_digest": "6d726c7a5814932c6378973e4a2ffbdb97348a90fc799ce04ac743022fc391f8"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Rigobert Fokam Souop",
+      "Laurent Bitjoka"
+    ],
+    "locator": "Section Eight, Problem Two, the clause asking for a structural explanation of the minimum host order of the cubic graph H.",
+    "path": "README.md",
+    "prior_credit": "Fokam Souop and Bitjoka give the order thirty-six construction in Theorem Four dot Twenty-Two. Their proof of Theorem Five dot One gives the computer-free lower bound of twenty-four and proves the exact value by checked SAT exclusions. Their Problem Two asks for a structural explanation of the exclusion in the remaining range.",
+    "revision": "698c513176a87dd7d272fa29bbd8cab3c7e8f47c",
+    "sha256": "ab10058584ca39e5eaa605f44bc19c32a79f2b256d9d838cbdb0ef553e9ddc41"
+  },
+  "source_digest": "ab10058584ca39e5eaa605f44bc19c32a79f2b256d9d838cbdb0ef553e9ddc41",
+  "sources": {
+    "README.md": {
+      "sha256": "ab10058584ca39e5eaa605f44bc19c32a79f2b256d9d838cbdb0ef553e9ddc41"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\n/-- The central vertex is none. Each of the three copies has four original\nvertices and the subdivision vertex numbered four. The subdivided edge\nhas endpoints zero and one. -/\ndef fokamSouopBitjokaHAdj :\n    Option (Fin 3 × Fin 5) → Option (Fin 3 × Fin 5) → Prop\n  | none, none => False\n  | none, some (_, b) => b = 4\n  | some (_, a), none => a = 4\n  | some (i, a), some (j, b) =>\n      i = j ∧\n        ((a = 4 ∧ (b = 0 ∨ b = 1)) ∨\n         (b = 4 ∧ (a = 0 ∨ a = 1)) ∨\n         (a ≠ 4 ∧ b ≠ 4 ∧ a ≠ b ∧\n          ¬ ((a = 0 ∧ b = 1) ∨ (a = 1 ∧ b = 0))))\n\n/-- An induced abelian Cayley embedding with a symmetric, zero-free\nconnection set. -/\ndef fokamSouopBitjokaHHasCayleyHost (A : Type) [AddCommGroup A] : Prop :=\n  ∃ S : Set A, 0 ∉ S ∧ (∀ s ∈ S, -s ∈ S) ∧\n    ∃ f : Option (Fin 3 × Fin 5) → A, Function.Injective f ∧\n      ∀ u v, u ≠ v → (fokamSouopBitjokaHAdj u v ↔ f u - f v ∈ S)\n\n/-- Problem 2 asks for a structural explanation of the exclusion of the\nhost orders left by the computer-free lower bound and the explicit host. -/\ndef wishpool_target_prop : Prop :=\n  ∀ (A : Type) [AddCommGroup A] [Finite A],\n    24 ≤ Nat.card A → Nat.card A < 36 → ¬ fokamSouopBitjokaHHasCayleyHost A\n",
+    "state": "preparing",
+    "target_digest": "6d726c7a5814932c6378973e4a2ffbdb97348a90fc799ce04ac743022fc391f8"
+  },
+  "target_id": "proposition"
+}
