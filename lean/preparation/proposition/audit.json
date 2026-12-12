@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The center has no loop, distinct copies are disjoint, and distinctness of endpoints is required for the remaining original edges.",
+      "clause": "graph-construction",
+      "conclusion": "This gives the sixteen-vertex graph in Figure Three, including the same nonedges between copies and within each copy.",
+      "definitions": "Each copy has four original vertices and a subdivision vertex. The original edge between zero and one is replaced by a path through vertex four.",
+      "dependencies": "Figure Three and the construction before Proposition Four dot Nineteen determine the adjacency, using the subdivided complete graph of Section Four.",
+      "hypotheses": "The center is joined exactly to the subdivision vertex in each copy. Edges between copy vertices require equal copy indices.",
+      "nonvacuity": "The vertex type gives one center and fifteen copy vertices. All three center edges and every replacement path are present.",
+      "quantifiers": "The adjacency relation is defined on every pair of vertices of one fixed graph with three indexed copies and a common center.",
+      "scope_and_credit": "Fokam Souop and Bitjoka specify the graph. Proposition Four dot Twenty credits Wallis and Chartrand and coauthors for the classical uniqueness result.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Empty sets and sets with involutions are included. Connection sets may generate a proper subgroup, as allowed by the paper.",
+      "clause": "finite-abelian-host",
+      "conclusion": "Every admissible connection set is tested, and the order refers to the vertex set of the whole Cayley graph.",
+      "definitions": "The set excludes zero and is closed under additive inversion. Inversion is an involution, so this closure gives equality with the inverse set.",
+      "dependencies": "Section Two point One gives the conditions for a connection set. Lemma Two dot Three gives the reduction to the component containing the image.",
+      "hypotheses": "The group structure and finiteness are explicit assumptions. Host existence requires both the zero exclusion and the symmetry condition.",
+      "nonvacuity": "Cyclic additive groups exist at all the candidate orders, and the empty set satisfies the connection-set conditions in each group.",
+      "quantifiers": "The target ranges over every finite additive abelian group in the interval. Negating host existence covers every admissible connection set.",
+      "scope_and_credit": "This is the whole-group convention of Fokam Souop and Bitjoka. Every admissible degree is included.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The pair test excludes a vertex compared with itself, in agreement with Definition Two dot One and the simple graph convention.",
+      "clause": "induced-embedding",
+      "conclusion": "The two implications preserve edges and exclude spurious edges, so the labelled image induces the required graph.",
+      "definitions": "The labelling sends each vertex to a group element. The equivalence uses the first label minus the second label.",
+      "dependencies": "Definition Two dot One and its displayed equivalence give the induced embedding test. The graph predicate supplies the adjacency side.",
+      "hypotheses": "Injectivity and distinctness occur explicitly, and the same symmetric zero-free connection set applies to every tested pair.",
+      "nonvacuity": "The graph has both edges and nonedges. Each group in the interval has at least sixteen elements, so injections of the vertices are possible.",
+      "quantifiers": "Host existence asks for a single injective labelling of all vertices. The test then applies to every ordered pair of distinct vertices.",
+      "scope_and_credit": "The adequacy criterion for induced embeddings is the one in the source paper. It compares adjacency and nonadjacency of pairs.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Orders twenty-four and thirty-five are included. Order thirty-six is attained and orders below twenty-four are already excluded by hand.",
+      "clause": "exclusion-range",
+      "conclusion": "The exclusion covers the twelve remaining orders. With the known lower bound and the explicit host it gives the exact minimum of thirty-six.",
+      "definitions": "Natural cardinality gives the order. Host existence packages the admissible connection set, injection and distinct-pair equivalence.",
+      "dependencies": "The proof of Theorem Five dot One supplies the smaller-order exclusion. Theorem Four dot Twenty-Two supplies the upper endpoint host.",
+      "hypotheses": "The lower bound is inclusive at twenty-four and the upper bound is strict at thirty-six. Finiteness is assumed separately.",
+      "nonvacuity": "Cyclic groups realize the endpoints. Table Two reports twenty-four group types in the interval as candidates for the paper’s calculation.",
+      "quantifiers": "Each finite additive abelian group with cardinality in the interval is quantified, and host existence is negated for each such group.",
+      "scope_and_credit": "The interval is the outstanding range for the structural explanation in Problem Two. The same authors settled it by checked SAT.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "All degrees and all remaining orders are in scope. Remark Six dot Seven lists four tight candidates that cover part of the obligation.",
+      "clause": "structural-explanation",
+      "conclusion": "A structural exclusion over the full interval answers the clause of Problem Two. The method is assessed from the argument and the Lean proposition expresses its conclusion.",
+      "definitions": "The Lean target expresses the exclusion using the fixed graph, the induced-host predicate and the order bounds. The manuscript states the method.",
+      "dependencies": "Problem Two provides the method criterion. Theorem Five dot One and Table Two provide the computational result. Proposition Five dot Four gives the limit of degree bounds.",
+      "hypotheses": "The scope uses the known computer-free lower bound and explicit host. The question asks for an explanation grounded in graph and host structure.",
+      "nonvacuity": "The numerical value is established by checked certificates. The paper asks for the structural explanation and gives limits of degree-only bounds.",
+      "quantifiers": "The mathematical obligation of the structural explanation covers every finite abelian group and every admissible connection set in the remaining interval.",
+      "scope_and_credit": "Fokam Souop and Bitjoka proposed the structural question and proved the numerical result. The Lean proposition on its own specifies the exclusion conclusion.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0c09f2898f06fe9818de01498a1c2ce6b978917ab8b88fdc5631a4902766d96c",
+  "repository": "lean4human/L4H-20261212-025220-E34C-StructuralAbelianCayleyHostOrderOfH",
+  "reviewer_operation": "site-review-Qf1llo3z-GKTAXdAxQPk7pZ1VhZ7g0Toz8p35upiWb4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The original question in Section Eight explicitly names the graph H and asks for a structural explanation of its minimum host order. Figure Three, the construction before Proposition Four dot Nineteen, and Definition Two dot One identify the graph, groups, connection sets and induced embedding condition. The computer-free part of the proof of Theorem Five dot One excludes orders below twenty-four. Theorem Four dot Twenty-Two constructs an order thirty-six host. The frozen manuscript therefore asks for the entire remaining exclusion. Lean quantifies over every finite additive abelian group in the interval and negates host existence. Table Two certifies this exclusion computationally. The manuscript retains the structural proof requirement of Problem Two as a criterion for the argument.",
+  "source_digest": "ab10058584ca39e5eaa605f44bc19c32a79f2b256d9d838cbdb0ef553e9ddc41",
+  "target_id": "proposition"
+}
