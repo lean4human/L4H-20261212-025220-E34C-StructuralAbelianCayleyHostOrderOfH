@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-025220-E34C-StructuralAbelianCayleyHostOrderOfH",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Give a structural argument that the graph $H$ has no induced embedding into any abelian Cayley graph of order $24$ through $35$. The graph $H$ has sixteen vertices. It is obtained by joining one new vertex to the subdivision vertex in each of three disjoint copies of $K_4$ with one edge subdivided.\n\nThe proof of Theorem 5.1 already rules out orders below $24$ without computer assistance. Theorem 4.22 gives a host of order $36$ in $\\mathbb{Z}_2 \\times \\mathbb{Z}_{18}$. The checked SAT computations establish $\\eta(H)=36$. Explain the exclusion of the remaining orders through the structure of $H$ and its potential abelian Cayley hosts, independently of the exhaustive SAT search in the paper.",
+          "title": "A structural explanation of the minimum abelian Cayley host order of H",
+          "value": "A structural exclusion of the remaining host orders would explain why the explicit host of order thirty-six is optimal. Proposition Five dot Four shows that the Erdős–Kelly conditions combined with a lower bound on host degree can yield a lower bound of at most twenty-six for this graph."
+        },
+        "zh": {
+          "statement": "给出结构论证，证明图 $H$ 不能诱导嵌入任何阶数在 $24$ 至 $35$ 之间的阿贝尔 Cayley 图。图 $H$ 有十六个顶点。取三个互不相交的副本，每个副本由 $K_4$ 的一条边细分一次得到，再添加一个新顶点并将其与每个副本的细分顶点相连。\n\n定理 5.1 的证明已用无计算的论证排除了小于 $24$ 的阶数。定理 4.22 在 $\\mathbb{Z}_2 \\times \\mathbb{Z}_{18}$ 上给出一个 $36$ 阶宿主。经证书核验的 SAT 计算确立了 $\\eta(H)=36$。请利用 $H$ 及其候选阿贝尔 Cayley 宿主的结构解释为何剩余阶数均不可能，给出独立于原文穷尽 SAT 搜索的论证。",
+          "title": "图 H 的最小阿贝尔 Cayley 宿主阶数的结构解释",
+          "value": "对剩余宿主阶数的结构排除将解释为何原文构造的三十六阶宿主最优。命题五点四表明，仅把宿主度数下界与 Erdős–Kelly 条件结合，对此图所能得到的阶数下界至多为二十六。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Rigobert Fokam Souop",
+          "Laurent Bitjoka"
+        ],
+        "locator": "Section Eight, Problem Two, the clause asking for a structural explanation of the minimum host order of the cubic graph H.",
+        "path": "README.md",
+        "prior_credit": "Fokam Souop and Bitjoka give the order thirty-six construction in Theorem Four dot Twenty-Two. Their proof of Theorem Five dot One gives the computer-free lower bound of twenty-four and proves the exact value by checked SAT exclusions. Their Problem Two asks for a structural explanation of the exclusion in the remaining range.",
+        "revision": "698c513176a87dd7d272fa29bbd8cab3c7e8f47c",
+        "sha256": "ab10058584ca39e5eaa605f44bc19c32a79f2b256d9d838cbdb0ef553e9ddc41"
+      },
+      "state": "preparing",
+      "target_digest": "6d726c7a5814932c6378973e4a2ffbdb97348a90fc799ce04ac743022fc391f8"
+    }
+  }
 }
