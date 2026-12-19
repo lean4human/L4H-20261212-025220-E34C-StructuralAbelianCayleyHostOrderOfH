@@ -61,7 +61,8 @@ theorem actions_valid (p : MaskPartial ℕ) (g : ℕ → ℕ) (hg : g ∈ action
     (mapTable_valid a (List.mem_filter.mp ha).1)
 def choices := encodedSortedMinChoices all actions
 
-def shiftTable : Array (List ShiftRule) := #[
+def shiftTable : Array (List ShiftRule) := (
+  [
   [⟨false, 0, 268435455⟩],
   [⟨true, 27, 134217728⟩, ⟨false, 1, 134217727⟩],
   [⟨true, 26, 201326592⟩, ⟨false, 2, 67108863⟩],
@@ -90,7 +91,7 @@ def shiftTable : Array (List ShiftRule) := #[
   [⟨true, 3, 268435448⟩, ⟨false, 25, 7⟩],
   [⟨true, 2, 268435452⟩, ⟨false, 26, 3⟩],
   [⟨true, 1, 268435454⟩, ⟨false, 27, 1⟩],
-]
+]).toArray
 def shifts (y : ℕ) : List ShiftRule := shiftTable[y]?.getD []
 theorem shifts_sound : ∀ a y : Fin 28, translatedSources (shifts y) a = [diff a y] := by decide
 theorem choices_bound (p : MaskPartial ℕ) (v : Vertex) (a : ℕ) (ha : a ∈ choices p v) : a < 28 :=
