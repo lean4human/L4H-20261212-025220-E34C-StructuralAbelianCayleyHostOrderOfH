@@ -2,7 +2,6 @@ import Sorted16x2Base
 import CompactTree
 
 namespace E34C.Sorted16x2
-set_option maxRecDepth 10000
 
 abbrev Closed := boundaryClosed 32 diff 19 choices
 theorem closeTree (s : MaskPartial ℕ) (b : List (MaskPartial ℕ)) (t : SearchTree)

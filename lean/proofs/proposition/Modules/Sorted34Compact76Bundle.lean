@@ -1,7 +1,6 @@
 import Sorted34Compact74Bundle
 
 namespace E34C.Sorted34
-set_option maxRecDepth 10000
 def state45927 := stateFrom [31, 1, 17, 0] 1523712 11811160090
 def cert45927 : SearchTree := .node [(11, .hole 0), (13, .node []), (15, .node []), (19, .node []), (21, .node []), (22, .node []), (29, .node [])]
 theorem tree45927 : Closed state45927 := by
@@ -270,7 +269,6 @@ theorem tree46480 : Closed state46480 := by
 end E34C.Sorted34
 
 namespace E34C.Sorted34
-set_option maxRecDepth 10000
 def state46519 := stateFrom [10, 2, 17, 0] 134905984 4378854660
 def cert46519 : SearchTree := .node [(3, .node []), (6, .node [(23, .node [])]), (9, .node []), (21, .node []), (23, .node []), (25, .node []), (29, .node [])]
 theorem tree46519 : Closed state46519 := by

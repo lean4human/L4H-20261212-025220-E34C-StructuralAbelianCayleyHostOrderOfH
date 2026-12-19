@@ -58,8 +58,6 @@ private theorem checked_model : E34CModel.target := by
   · exact Sorted34.no_host
   · exact Sorted35.no_host
 
-theorem wishpool_proof : wishpool_target_prop := by
+theorem wishpool_solution : wishpool_target_prop := by
   change E34CModel.target
   exact checked_model
-
-#print axioms wishpool_proof

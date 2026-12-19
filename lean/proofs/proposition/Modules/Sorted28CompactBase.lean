@@ -2,7 +2,6 @@ import Sorted28Base
 import CompactTree
 
 namespace E34C.Sorted28
-set_option maxRecDepth 10000
 
 abbrev Closed := boundaryClosed 28 diff 12 choices
 theorem closeTree (s : MaskPartial ℕ) (b : List (MaskPartial ℕ)) (t : SearchTree)

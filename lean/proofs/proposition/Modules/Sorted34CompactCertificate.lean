@@ -12,4 +12,3 @@ theorem no_host : ¬ E34CModel.hasCayleyHost A := by
     change encodedSearch all diff 21 choices state47509 rootedOrder = false
     exact tree47509
 end E34C.Sorted34
-#print axioms E34C.Sorted34.no_host

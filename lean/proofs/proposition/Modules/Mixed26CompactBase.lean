@@ -2,7 +2,6 @@ import Mixed26PackedBase
 import CompactTree
 
 namespace E34C.Mixed26
-set_option maxRecDepth 10000
 
 abbrev Closed := boundaryClosed 26 diff 8 choices
 theorem closeTree (s : MaskPartial ℕ) (b : List (MaskPartial ℕ)) (t : SearchTree)

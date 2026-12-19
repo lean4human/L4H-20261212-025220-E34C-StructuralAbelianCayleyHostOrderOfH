@@ -1,7 +1,6 @@
 import Sorted14x2Compact4Bundle
 
 namespace E34C.Sorted14x2
-set_option maxRecDepth 10000
 def state4385 := stateFrom [13, 8, 4, 0] 18874896 34742560
 def cert4385 : SearchTree := .node [(1, .node [(17, .node [])]), (12, .node []), (17, .node [])]
 theorem tree4385 : Closed state4385 := by

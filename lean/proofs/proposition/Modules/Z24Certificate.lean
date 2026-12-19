@@ -269,4 +269,3 @@ theorem no_host : ¬ E34CModel.hasCayleyHost (ZMod 24) := by
   rw [reps]
   exact node0_0
 end E34C.Z24
-#print axioms E34C.Z24.no_host

@@ -1,7 +1,6 @@
 import Sorted16x2CompactBase
 
 namespace E34C.Sorted16x2
-set_option maxRecDepth 10000
 def state97 := stateFrom [6, 2, 1, 0] 2281701514 1409286228
 def cert97 : SearchTree := .node [(5, .node []), (9, .node []), (13, .node []), (18, .node []), (19, .node []), (20, .node []), (21, .node []), (29, .node [])]
 theorem tree97 : Closed state97 := by
@@ -195,7 +194,6 @@ theorem tree675 : Closed state675 := by
 end E34C.Sorted16x2
 
 namespace E34C.Sorted16x2
-set_option maxRecDepth 10000
 def state699 := stateFrom [21, 16, 5, 19, 2, 1, 0] 2149867530 1880854580
 def cert699 : SearchTree := .node [(7, .node [(22, .node [(25, .node [])])]), (8, .node []), (22, .node [])]
 theorem tree699 : Closed state699 := by

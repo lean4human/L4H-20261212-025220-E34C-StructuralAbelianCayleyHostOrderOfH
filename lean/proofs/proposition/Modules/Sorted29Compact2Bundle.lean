@@ -1,7 +1,6 @@
 import Sorted29Compact0Bundle
 
 namespace E34C.Sorted29
-set_option maxRecDepth 10000
 def state1435 := stateFrom [4, 1, 0] 335544330 33554448
 def cert1435 : SearchTree := .node [(6, .node [(7, .node []), (9, .node [])]), (8, .node [(5, .node [(6, .node [])]), (6, .node []), (11, .node [])]), (9, .hole 0), (10, .hole 1), (11, .hole 2), (12, .hole 3), (13, .hole 4), (14, .hole 5), (16, .hole 6), (18, .hole 7), (19, .hole 8), (20, .hole 9), (21, .hole 10), (22, .hole 11), (23, .hole 12), (24, .hole 13), (25, .hole 14), (27, .hole 15)]
 theorem tree1435 : Closed state1435 := by
@@ -300,7 +299,6 @@ theorem tree2207 : Closed state2207 := by
 end E34C.Sorted29
 
 namespace E34C.Sorted29
-set_option maxRecDepth 10000
 def state2208 := stateFrom [7, 1, 0] 276824130 4194432
 def cert2208 : SearchTree := .node [(9, .node [(15, .node [])]), (10, .node []), (11, .node []), (12, .node [(13, .node [])]), (14, .hole 0), (16, .node [(22, .node [])]), (17, .hole 1), (18, .hole 2), (19, .hole 3), (20, .hole 4), (21, .hole 5), (22, .hole 6), (24, .hole 7), (25, .hole 8), (26, .hole 9), (27, .hole 10)]
 theorem tree2208 : Closed state2208 := by

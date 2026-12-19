@@ -441,4 +441,3 @@ theorem finite_abelian_standard (A : Type) [AddCommGroup A] [Finite A]
   obtain ⟨r,hr,⟨f⟩⟩ := classify_standard (Nat.card A) l hn hn' hl
   exact ⟨r,hr,⟨e.trans f⟩⟩
 end E34C
-#print axioms E34C.finite_abelian_standard

@@ -1,7 +1,6 @@
 import Sorted12x2Compact2Bundle
 
 namespace E34C.Sorted12x2
-set_option maxRecDepth 10000
 def state809 := stateFrom [6, 0] 262208 0
 def cert809 : SearchTree := .node [(1, .node [(12, .node []), (13, .node [])]), (2, .hole 0), (3, .hole 1), (4, .hole 2), (5, .hole 3), (7, .hole 4), (8, .hole 5), (12, .node [(14, .node [(20, .node [])])]), (14, .node [])]
 theorem tree809 : Closed state809 := by

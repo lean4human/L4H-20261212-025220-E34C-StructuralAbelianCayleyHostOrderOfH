@@ -1,7 +1,6 @@
 import Mixed26Compact6Bundle
 
 namespace E34C.Mixed26
-set_option maxRecDepth 10000
 def state4095 := stateFrom [7, 15, 2, 0] 18882596 821632
 def cert4095 : SearchTree := .node [(20, .node [])]
 theorem tree4095 : Closed state4095 := by
@@ -312,7 +311,6 @@ theorem tree4496 : Closed state4496 := by
 end E34C.Mixed26
 
 namespace E34C.Mixed26
-set_option maxRecDepth 10000
 def state4521 := stateFrom [11, 19, 2, 0] 16908804 821632
 def cert4521 : SearchTree := .node [(10, .node []), (15, .node []), (20, .node [])]
 theorem tree4521 : Closed state4521 := by
