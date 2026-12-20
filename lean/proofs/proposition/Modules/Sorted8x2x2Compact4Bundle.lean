@@ -9,13 +9,13 @@ theorem tree2784 : Closed state2784 := by
     simp only [List.mem_cons,List.not_mem_nil,or_false] at hb
     subst b
     exact tree2783
-  · decide
+  · rfl
 def state2852 := stateFrom [15, 14, 5, 4, 0] 335545362 683722784
 def cert2852 : SearchTree := .node [(31, .node [(16, .node [(12, .node [])]), (17, .node [(13, .node [])]), (26, .node [(22, .node [])])])]
 theorem tree2852 : Closed state2852 := by
   apply closeTree state2852 [] cert2852
   · simp
-  · decide
+  · rfl
 def state2871 := stateFrom [14, 5, 4, 0] 335545362 675301408
 def cert2871 : SearchTree := .node [(6, .node []), (9, .node []), (15, .hole 0), (18, .node []), (20, .node []), (22, .node []), (23, .node []), (31, .node [])]
 theorem tree2871 : Closed state2871 := by
@@ -24,25 +24,25 @@ theorem tree2871 : Closed state2871 := by
     simp only [List.mem_cons,List.not_mem_nil,or_false] at hb
     subst b
     exact tree2852
-  · decide
+  · rfl
 def state2886 := stateFrom [17, 5, 4, 0] 270540818 538054688
 def cert2886 : SearchTree := .node [(9, .node []), (16, .node []), (24, .node [])]
 theorem tree2886 : Closed state2886 := by
   apply closeTree state2886 [] cert2886
   · simp
-  · decide
+  · rfl
 def state2921 := stateFrom [21, 20, 5, 4, 0] 268501010 540160032
 def cert2921 : SearchTree := .node []
 theorem tree2921 : Closed state2921 := by
   apply closeTree state2921 [] cert2921
   · simp
-  · decide
+  · rfl
 def state2922 := stateFrom [24, 20, 5, 4, 0] 270606354 554832160
 def cert2922 : SearchTree := .node []
 theorem tree2922 : Closed state2922 := by
   apply closeTree state2922 [] cert2922
   · simp
-  · decide
+  · rfl
 def state2923 := stateFrom [20, 5, 4, 0] 268501010 538054688
 def cert2923 : SearchTree := .node [(6, .node [(21, .node [(3, .node [(31, .node [])]), (18, .node [(14, .node [])]), (19, .node [])])]), (9, .node []), (21, .hole 0), (24, .hole 1)]
 theorem tree2923 : Closed state2923 := by
@@ -52,49 +52,49 @@ theorem tree2923 : Closed state2923 := by
     rcases hb with rfl | rfl
     · exact tree2921
     · exact tree2922
-  · decide
+  · rfl
 def state2999 := stateFrom [9, 21, 5, 4, 0] 269619218 572596768
 def cert2999 : SearchTree := .node [(13, .node []), (29, .node [])]
 theorem tree2999 : Closed state2999 := by
   apply closeTree state2999 [] cert2999
   · simp
-  · decide
+  · rfl
 def state3002 := stateFrom [12, 21, 5, 4, 0] 302121490 556871968
 def cert3002 : SearchTree := .node []
 theorem tree3002 : Closed state3002 := by
   apply closeTree state3002 [] cert3002
   · simp
-  · decide
+  · rfl
 def state3021 := stateFrom [13, 21, 5, 4, 0] 285344018 572596768
 def cert3021 : SearchTree := .node [(25, .node [])]
 theorem tree3021 : Closed state3021 := by
   apply closeTree state3021 [] cert3021
   · simp
-  · decide
+  · rfl
 def state3028 := stateFrom [14, 21, 5, 4, 0] 402786322 610362400
 def cert3028 : SearchTree := .node []
 theorem tree3028 : Closed state3028 := by
   apply closeTree state3028 [] cert3028
   · simp
-  · decide
+  · rfl
 def state3029 := stateFrom [20, 21, 5, 4, 0] 268566546 540094496
 def cert3029 : SearchTree := .node []
 theorem tree3029 : Closed state3029 := by
   apply closeTree state3029 [] cert3029
   · simp
-  · decide
+  · rfl
 def state3047 := stateFrom [25, 21, 5, 4, 0] 269619218 572596768
 def cert3047 : SearchTree := .node [(29, .node [])]
 theorem tree3047 : Closed state3047 := by
   apply closeTree state3047 [] cert3047
   · simp
-  · decide
+  · rfl
 def state3048 := stateFrom [29, 21, 5, 4, 0] 285344018 572596768
 def cert3048 : SearchTree := .node []
 theorem tree3048 : Closed state3048 := by
   apply closeTree state3048 [] cert3048
   · simp
-  · decide
+  · rfl
 def state3049 := stateFrom [21, 5, 4, 0] 268566546 539041824
 def cert3049 : SearchTree := .node [(6, .node [(20, .node [(3, .node [(31, .node [])]), (18, .node [(14, .node [])]), (19, .node [(15, .node [])])])]), (9, .hole 0), (12, .hole 1), (13, .hole 2), (14, .hole 3), (20, .hole 4), (25, .hole 5), (29, .hole 6)]
 theorem tree3049 : Closed state3049 := by
@@ -109,25 +109,25 @@ theorem tree3049 : Closed state3049 := by
     · exact tree3029
     · exact tree3047
     · exact tree3048
-  · decide
+  · rfl
 def state3075 := stateFrom [24, 5, 4, 0] 269488146 555753760
 def cert3075 : SearchTree := .node [(6, .node []), (9, .node [(25, .node [])]), (17, .node []), (25, .node [])]
 theorem tree3075 : Closed state3075 := by
   apply closeTree state3075 [] cert3075
   · simp
-  · decide
+  · rfl
 def state3098 := stateFrom [25, 5, 4, 0] 270540818 571478560
 def cert3098 : SearchTree := .node [(9, .node [(24, .node [])]), (24, .node []), (29, .node [])]
 theorem tree3098 : Closed state3098 := by
   apply closeTree state3098 [] cert3098
   · simp
-  · decide
+  · rfl
 def state3156 := stateFrom [29, 5, 4, 0] 301990418 553648416
 def cert3156 : SearchTree := .node [(2, .node []), (6, .node []), (12, .node [(16, .node [])]), (16, .node [(20, .node [])]), (17, .node []), (20, .node [])]
 theorem tree3156 : Closed state3156 := by
   apply closeTree state3156 [] cert3156
   · simp
-  · decide
+  · rfl
 def state3157 := stateFrom [5, 4, 0] 268435474 536870944
 def cert3157 : SearchTree := .node [(6, .hole 0), (8, .hole 1), (10, .hole 2), (12, .hole 3), (13, .node [(10, .node []), (12, .node []), (17, .node []), (20, .node [])]), (14, .hole 4), (16, .node [(17, .node [])]), (17, .hole 5), (20, .hole 6), (21, .hole 7), (24, .hole 8), (25, .hole 9), (29, .hole 10)]
 theorem tree3157 : Closed state3157 := by
@@ -146,13 +146,13 @@ theorem tree3157 : Closed state3157 := by
     · exact tree3075
     · exact tree3098
     · exact tree3156
-  · decide
+  · rfl
 def state3188 := stateFrom [10, 9, 8, 4, 0] 805306428 1191184194
 def cert3188 : SearchTree := .node [(13, .node [(2, .node [(30, .node [])]), (28, .node [(30, .node [])]), (29, .node [(30, .node [])]), (31, .node [])])]
 theorem tree3188 : Closed state3188 := by
   apply closeTree state3188 [] cert3188
   · simp
-  · decide
+  · rfl
 def state3222 := stateFrom [9, 8, 4, 0] 805306416 50332418
 def cert3222 : SearchTree := .node [(10, .hole 0), (12, .node [(14, .node [])]), (13, .node [(14, .node []), (25, .node [])]), (14, .node []), (24, .node []), (25, .node [])]
 theorem tree3222 : Closed state3222 := by
@@ -161,25 +161,25 @@ theorem tree3222 : Closed state3222 := by
     simp only [List.mem_cons,List.not_mem_nil,or_false] at hb
     subst b
     exact tree3188
-  · decide
+  · rfl
 def state3260 := stateFrom [16, 8, 4, 0] 269488144 16843008
 def cert3260 : SearchTree := .node [(1, .node []), (13, .node [])]
 theorem tree3260 : Closed state3260 := by
   apply closeTree state3260 [] cert3260
   · simp
-  · decide
+  · rfl
 def state3285 := stateFrom [20, 8, 4, 0] 268501008 17830144
 def cert3285 : SearchTree := .node [(1, .node [(24, .node [])]), (9, .node [(24, .node [])]), (24, .node [])]
 theorem tree3285 : Closed state3285 := by
   apply closeTree state3285 [] cert3285
   · simp
-  · decide
+  · rfl
 def state3291 := stateFrom [24, 8, 4, 0] 269488144 16843008
 def cert3291 : SearchTree := .node [(1, .node []), (9, .node [])]
 theorem tree3291 : Closed state3291 := by
   apply closeTree state3291 [] cert3291
   · simp
-  · decide
+  · rfl
 def state3292 := stateFrom [8, 4, 0] 268435472 16777472
 def cert3292 : SearchTree := .node [(9, .hole 0), (13, .node [(1, .node [(17, .node [])]), (10, .node []), (12, .node []), (14, .node []), (17, .node [])]), (16, .hole 1), (20, .hole 2), (24, .hole 3)]
 theorem tree3292 : Closed state3292 := by
@@ -191,7 +191,7 @@ theorem tree3292 : Closed state3292 := by
     · exact tree3260
     · exact tree3285
     · exact tree3291
-  · decide
+  · rfl
 end E34C.Sorted8x2x2
 
 namespace E34C.Sorted8x2x2
@@ -200,13 +200,13 @@ def cert3316 : SearchTree := .node [(24, .node [(31, .node [])]), (25, .node [])
 theorem tree3316 : Closed state3316 := by
   apply closeTree state3316 [] cert3316
   · simp
-  · decide
+  · rfl
 def state3326 := stateFrom [30, 11, 7, 10, 9, 4, 0] 1879048310 2393947784
 def cert3326 : SearchTree := .node [(24, .node [(31, .node [])]), (26, .node []), (27, .node []), (31, .node [])]
 theorem tree3326 : Closed state3326 := by
   apply closeTree state3326 [] cert3326
   · simp
-  · decide
+  · rfl
 def state3327 := stateFrom [11, 7, 10, 9, 4, 0] 1879048310 2382368392
 def cert3327 : SearchTree := .node [(28, .node [(24, .node []), (25, .node []), (26, .node [])]), (29, .hole 0), (30, .hole 1)]
 theorem tree3327 : Closed state3327 := by
@@ -216,7 +216,7 @@ theorem tree3327 : Closed state3327 := by
     rcases hb with rfl | rfl
     · exact tree3316
     · exact tree3326
-  · decide
+  · rfl
 def state3341 := stateFrom [7, 10, 9, 4, 0] 1879048304 2248148616
 def cert3341 : SearchTree := .node [(11, .hole 0)]
 theorem tree3341 : Closed state3341 := by
@@ -225,13 +225,13 @@ theorem tree3341 : Closed state3341 := by
     simp only [List.mem_cons,List.not_mem_nil,or_false] at hb
     subst b
     exact tree3327
-  · decide
+  · rfl
 def state3375 := stateFrom [15, 11, 10, 9, 4, 0] 1879048310 2390789768
 def cert3375 : SearchTree := .node [(28, .node [(24, .node [])]), (29, .node [(3, .node []), (31, .node [])]), (30, .node [(3, .node []), (31, .node [])])]
 theorem tree3375 : Closed state3375 := by
   apply closeTree state3375 [] cert3375
   · simp
-  · decide
+  · rfl
 def state3385 := stateFrom [11, 10, 9, 4, 0] 1879048310 2382368392
 def cert3385 : SearchTree := .node [(15, .hole 0)]
 theorem tree3385 : Closed state3385 := by
@@ -240,13 +240,13 @@ theorem tree3385 : Closed state3385 := by
     simp only [List.mem_cons,List.not_mem_nil,or_false] at hb
     subst b
     exact tree3375
-  · decide
+  · rfl
 def state3451 := stateFrom [24, 10, 9, 4, 0] 1879441520 118494984
 def cert3451 : SearchTree := .node []
 theorem tree3451 : Closed state3451 := by
   apply closeTree state3451 [] cert3451
   · simp
-  · decide
+  · rfl
 def state3456 := stateFrom [10, 9, 4, 0] 1879048304 100664840
 def cert3456 : SearchTree := .node [(7, .hole 0), (11, .hole 1), (12, .node [(13, .node []), (14, .node [])]), (13, .node [(15, .node [])]), (14, .node [(15, .node [])]), (15, .node []), (24, .hole 2)]
 theorem tree3456 : Closed state3456 := by
@@ -257,37 +257,37 @@ theorem tree3456 : Closed state3456 := by
     · exact tree3341
     · exact tree3385
     · exact tree3451
-  · decide
+  · rfl
 def state3534 := stateFrom [16, 9, 4, 0] 806359088 33620480
 def cert3534 : SearchTree := .node [(13, .node [(17, .node []), (21, .node [])]), (17, .node [(21, .node [])]), (21, .node [])]
 theorem tree3534 : Closed state3534 := by
   apply closeTree state3534 [] cert3534
   · simp
-  · decide
+  · rfl
 def state3579 := stateFrom [20, 9, 4, 0] 805371952 36712960
 def cert3579 : SearchTree := .node [(17, .node [(25, .node [])]), (24, .node [(25, .node [])]), (25, .node [])]
 theorem tree3579 : Closed state3579 := by
   apply closeTree state3579 [] cert3579
   · simp
-  · decide
+  · rfl
 def state3601 := stateFrom [21, 9, 4, 0] 805437488 36712960
 def cert3601 : SearchTree := .node [(13, .node []), (24, .node [(25, .node [])]), (25, .node [])]
 theorem tree3601 : Closed state3601 := by
   apply closeTree state3601 [] cert3601
   · simp
-  · decide
+  · rfl
 def state3625 := stateFrom [24, 9, 4, 0] 806359088 50463488
 def cert3625 : SearchTree := .node [(10, .node []), (21, .node [(25, .node [])]), (25, .node [])]
 theorem tree3625 : Closed state3625 := by
   apply closeTree state3625 [] cert3625
   · simp
-  · decide
+  · rfl
 def state3666 := stateFrom [25, 9, 4, 0] 807411760 33620480
 def cert3666 : SearchTree := .node [(2, .node []), (10, .node []), (12, .node []), (20, .node [(24, .node [])]), (24, .node [])]
 theorem tree3666 : Closed state3666 := by
   apply closeTree state3666 [] cert3666
   · simp
-  · decide
+  · rfl
 def state3667 := stateFrom [9, 4, 0] 805306416 33554944
 def cert3667 : SearchTree := .node [(10, .hole 0), (14, .node [(11, .node []), (12, .node []), (13, .node []), (19, .node [])]), (16, .hole 1), (17, .node [(12, .node []), (20, .node [])]), (20, .hole 2), (21, .hole 3), (24, .hole 4), (25, .hole 5)]
 theorem tree3667 : Closed state3667 := by
@@ -301,25 +301,25 @@ theorem tree3667 : Closed state3667 := by
     · exact tree3601
     · exact tree3625
     · exact tree3666
-  · decide
+  · rfl
 def state3799 := stateFrom [17, 13, 12, 4, 0] 855638832 3289090
 def cert3799 : SearchTree := .node [(20, .node []), (21, .node [])]
 theorem tree3799 : Closed state3799 := by
   apply closeTree state3799 [] cert3799
   · simp
-  · decide
+  · rfl
 def state3800 := stateFrom [20, 13, 12, 4, 0] 318767888 3223554
 def cert3800 : SearchTree := .node []
 theorem tree3800 : Closed state3800 := by
   apply closeTree state3800 [] cert3800
   · simp
-  · decide
+  · rfl
 def state3801 := stateFrom [21, 13, 12, 4, 0] 318767888 3289090
 def cert3801 : SearchTree := .node []
 theorem tree3801 : Closed state3801 := by
   apply closeTree state3801 [] cert3801
   · simp
-  · decide
+  · rfl
 def state3802 := stateFrom [13, 12, 4, 0] 318767888 3158018
 def cert3802 : SearchTree := .node [(5, .node [(20, .node [(25, .node [])]), (21, .node [(24, .node [])])]), (16, .node [(20, .node []), (21, .node [])]), (17, .hole 0), (20, .hole 1), (21, .hole 2)]
 theorem tree3802 : Closed state3802 := by
@@ -330,7 +330,7 @@ theorem tree3802 : Closed state3802 := by
     · exact tree3799
     · exact tree3800
     · exact tree3801
-  · decide
+  · rfl
 def state3803 := stateFrom [12, 4, 0] 285212944 1052672
 def cert3803 : SearchTree := .node [(13, .hole 0)]
 theorem tree3803 : Closed state3803 := by
@@ -339,13 +339,13 @@ theorem tree3803 : Closed state3803 := by
     simp only [List.mem_cons,List.not_mem_nil,or_false] at hb
     subst b
     exact tree3802
-  · decide
+  · rfl
 def state3865 := stateFrom [23, 7, 14, 13, 4, 0] 369165840 2162745480
 def cert3865 : SearchTree := .node [(16, .node [(12, .node [])]), (25, .node [(21, .node [])]), (26, .node [(22, .node [])])]
 theorem tree3865 : Closed state3865 := by
   apply closeTree state3865 [] cert3865
   · simp
-  · decide
+  · rfl
 def state3867 := stateFrom [7, 14, 13, 4, 0] 369100304 2153799816
 def cert3867 : SearchTree := .node [(20, .node [(19, .node [(15, .node [])]), (25, .node [(21, .node [])]), (26, .node [(22, .node [])])]), (23, .hole 0)]
 theorem tree3867 : Closed state3867 := by
@@ -354,7 +354,7 @@ theorem tree3867 : Closed state3867 := by
     simp only [List.mem_cons,List.not_mem_nil,or_false] at hb
     subst b
     exact tree3865
-  · decide
+  · rfl
 def state3893 := stateFrom [14, 13, 4, 0] 369100304 6316040
 def cert3893 : SearchTree := .node [(7, .hole 0), (17, .node []), (18, .node []), (20, .node []), (23, .node []), (31, .node [])]
 theorem tree3893 : Closed state3893 := by
@@ -363,11 +363,11 @@ theorem tree3893 : Closed state3893 := by
     simp only [List.mem_cons,List.not_mem_nil,or_false] at hb
     subst b
     exact tree3867
-  · decide
+  · rfl
 def state3961 := stateFrom [21, 13, 4, 0] 302121488 18882816
 def cert3961 : SearchTree := .node [(1, .node []), (2, .node []), (6, .node []), (12, .node [(16, .node [])]), (16, .node [(20, .node [])]), (20, .node [])]
 theorem tree3961 : Closed state3961 := by
   apply closeTree state3961 [] cert3961
   · simp
-  · decide
+  · rfl
 end E34C.Sorted8x2x2

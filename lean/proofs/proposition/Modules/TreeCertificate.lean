@@ -1,4 +1,4 @@
-import FastLocal
+import FastCount
 
 namespace E34C
 
@@ -22,7 +22,7 @@ def checkTree (n : ℕ) (diff : ℕ → ℕ → ℕ) (rules : ℕ → List Shift
     | some (q,rs) => decide (p=q ∧ rest=rs)
   | fuel+1, p, v::w::ws, .node children =>
     p.labels.all (fun x => decide (x.2<n)) &&
-    (shiftedActiveChoices n diff rules cap choices p v (w::ws) == children.map Prod.fst) &&
+    (fastActiveChoices n diff rules cap choices p v (w::ws) == children.map Prod.fst) &&
     children.all (fun c =>
       checkTree n diff rules cap choices boundary fuel (encodedExtend diff p v c.1) (w::ws) c.2)
   | _+1, _, _, .node _ => false
@@ -66,6 +66,7 @@ theorem checkTree_sound (n : ℕ) (diff : ℕ → ℕ → ℕ) (rules : ℕ → 
           have hlabel : ∀ x ∈ p.labels, x.2<n := h.1.1
           apply encodedSearch_false_of_active
           rw [← shiftedActiveChoices_eq n diff rules ht cap choices p v (w::ws) hlabel (hchoices p v),
+            ← fastActiveChoices_eq,
             h.1.2]
           intro a ha
           obtain ⟨c,hc,he⟩ := List.mem_map.mp ha

@@ -9,13 +9,13 @@ theorem tree7014 : Closed state7014 := by
     simp only [List.mem_cons,List.not_mem_nil,or_false] at hb
     subst b
     exact tree7013
-  · decide
+  · rfl
 def state7068 := stateFrom [29, 25, 1, 0] 1358954634 704643156
 def cert7068 : SearchTree := .node [(22, .node []), (26, .node [])]
 theorem tree7068 : Closed state7068 := by
   apply closeTree state7068 [] cert7068
   · simp
-  · decide
+  · rfl
 def state7069 := stateFrom [25, 1, 0] 1090519170 33554496
 def cert7069 : SearchTree := .node [(27, .node [(20, .node [])]), (28, .node [(11, .node []), (18, .node []), (21, .node []), (26, .node []), (29, .node [])]), (29, .hole 0)]
 theorem tree7069 : Closed state7069 := by
@@ -24,13 +24,13 @@ theorem tree7069 : Closed state7069 := by
     simp only [List.mem_cons,List.not_mem_nil,or_false] at hb
     subst b
     exact tree7068
-  · decide
+  · rfl
 def state7112 := stateFrom [29, 1, 0] 1342177290 536870916
 def cert7112 : SearchTree := .node []
 theorem tree7112 : Closed state7112 := by
   apply closeTree state7112 [] cert7112
   · simp
-  · decide
+  · rfl
 def state7113 := stateFrom [1, 0] 1073741826 0
 def cert7113 : SearchTree := .node [(2, .hole 0), (3, .hole 1), (4, .hole 2), (5, .hole 3), (6, .hole 4), (7, .hole 5), (8, .hole 6), (9, .hole 7), (10, .hole 8), (11, .hole 9), (12, .hole 10), (13, .hole 11), (14, .hole 12), (15, .hole 13), (17, .hole 14), (18, .hole 15), (19, .hole 16), (20, .hole 17), (21, .hole 18), (22, .hole 19), (23, .hole 20), (24, .hole 21), (25, .hole 22), (26, .node [(28, .node [(3, .node []), (22, .node [])])]), (27, .node [(29, .node [(24, .node [])])]), (28, .node []), (29, .hole 23)]
 theorem tree7113 : Closed state7113 := by
@@ -62,7 +62,7 @@ theorem tree7113 : Closed state7113 := by
     · exact tree7014
     · exact tree7069
     · exact tree7112
-  · decide
+  · rfl
 def state7114 := stateFrom [0] 0 0
 def cert7114 : SearchTree := .node [(1, .hole 0)]
 theorem tree7114 : Closed state7114 := by
@@ -71,5 +71,5 @@ theorem tree7114 : Closed state7114 := by
     simp only [List.mem_cons,List.not_mem_nil,or_false] at hb
     subst b
     exact tree7113
-  · decide
+  · rfl
 end E34C.Sorted31
